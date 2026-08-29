@@ -1,0 +1,10 @@
+pydantic
+pytest
+pytest-asyncio
+docker
+PyGithub
+httpx
+python-dotenv
+rich
+ruff
+mypy
